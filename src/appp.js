@@ -2,32 +2,40 @@ const express  = require('express');
 
 const app = express ();
 
-// middlewear
+// error
 
-const {AdminAuth} = require("./middlewear/auth");
+  app.use("/",(err,req,res , next) => {
 
-app.use("/admin" , AdminAuth);
+    if(err) {
+        res.status(500).send("error");
+    }
 
- app.get("/admin/GetData",(req,res) => {
+  });
 
-  res.send("get");
-
-
- });
 
  app.get("/admin/deleteData",(req,res) => {
+    try{
+ throw new Error("hjhfjhjdh");
+  res.send("user data send");
+    }
+    catch(err){
+        res.status(500).send("some error");
+    }
+
+ });
+
+  app.use("/",(err,req,res , next) => {
+
+    if(err) {
+        res.status(500).send("error");
+    }
  
-  res.send("delete");
+  
 
 
  });
 
-  app.use("/user",(req,res) => {
- 
-  res.send("user");
 
-
- });
 
 
 
