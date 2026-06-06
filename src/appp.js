@@ -4,23 +4,31 @@ const app = express ();
 
 // middlewear
 
-app.use("/user",(req,res,next) => {
- console.log("middlewear");
- next();
-res.send("middlewear");
-   });
+const {AdminAuth} = require("./middlewear/auth");
+
+app.use("/admin" , AdminAuth);
+
+ app.get("/admin/GetData",(req,res) => {
+
+  res.send("get");
 
 
-   app.get("/user",(req,res) => {
-       console.log("resp1");
- res.send("route 1");
-   });
+ });
+
+ app.get("/admin/deleteData",(req,res) => {
+ 
+  res.send("delete");
 
 
-   app.get("/user",(req,res) => {
- console.log("resp2");
- res.send("route 2");
-   });
+ });
+
+  app.use("/user",(req,res) => {
+ 
+  res.send("user");
+
+
+ });
+
 
 
 app.listen(3000 , () => {
