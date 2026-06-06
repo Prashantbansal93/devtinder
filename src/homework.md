@@ -10,3 +10,14 @@
 - js object vs json difference
 - and the express.json middleware to your app
 -make your signup api dynamic to recieve data from end user
+
+LEC-12 - 
+- create a connection request schema 
+- send connection request api
+-proper valdation of data
+-think abt all corner cases
+- $or query $and query
+- read more abt indexes in mongo db
+- why do we need indexs in mongodb
+- what re the advantages and diadv of creating
+- read this article about compound indexes 

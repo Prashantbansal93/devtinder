@@ -1,0 +1,2 @@
+- first we will acces express.router for routing
+- then we will used authRouter in place of app, they will work in a same way               

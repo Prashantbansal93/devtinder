@@ -13,6 +13,27 @@ const validate_signup = (req ) => {
         throw new Error("not strong password");
     }
 };
+
+
+const validateEditProfileData = (req) => {
+
+    const allowedEditFields = [
+        "firstName",
+    "LastName",
+    "emailId",
+    "photoUrl",
+    "gender",
+    "age",
+    "about",
+    "skills",
+    ];
+const isEditAllowed = Object.keys(req.body).every((field) =>
+allowedEditFields.includes(field)
+);
+return isEditAllowed;
+
+}
 module.exports = {
-    validate_signup
+    validate_signup,
+    validateEditProfileData
 };

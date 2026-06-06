@@ -23,3 +23,35 @@
 
  - after all this we will add the cookie parser thing and then we can read the cookie  
  - he explained a situatioin in which he deleted cookie of get profile , nd then tried toread cookie and wa uncable toread , so then he again done the login thing  and wasthen able to  reaad the cookie cause the cookie was again there
+
+
+
+ - u cn offload making and initiating the jwt , by creating some methods in the scema
+
+ ( making profile edit thijng) -> 
+ - first we willl create a function validateeditprofile 
+  and call this function inside the main api .profilerouter.patch("profile/edit  ( req,res) => {
+
+  }) 
+  if its not valid throw error also we cretae  try and catch and the we will call the input of req.body
+
+  -  now to run the function , we will make the function nside vlidation block in whoch we willl validate it by crating object.keys  and iteratig t on them so that it will alow only some filed which we have already mentioned
+
+  (imp - if we do re.json instaead of res.send then it will give the whole data instead of a single response)
+
+
+
+  (lec -12) {
+    - first u will create a connection request bt in a diferent schema other than user
+
+    -enums to restrict user for some values 
+  }
+
+
+
+
+
+
+
+
+

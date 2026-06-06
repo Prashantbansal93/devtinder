@@ -20,7 +20,7 @@ const userAuth = async(req,res,next) => {
   try{
     const{token} = req.cookies;
     if(!token){
-      res.status(409).send("cookie not found");
+      return res.status(401).send("please login !");
     }
 
   const decodedobj  = await jwt.verify(token , "dev@tinder790");
